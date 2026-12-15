@@ -1,0 +1,29 @@
+# Go binaries & test outputs
+/xmasshop
+/backend/backend
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+coverage.txt
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE & Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs & temporary files
+*.log
+tmp/
+
+# Примечание: файлы data/*.json НЕ игнорируются — в них хранится каталог, промокоды и демо-заказ
