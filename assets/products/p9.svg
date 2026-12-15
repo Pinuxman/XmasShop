@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Подарочный бокс Зимний вечер">
+  <defs>
+    <linearGradient id="p9bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FBF6F0"/>
+      <stop offset="100%" stop-color="#F0E5D8"/>
+    </linearGradient>
+    <linearGradient id="boxRed" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D91E2A"/>
+      <stop offset="100%" stop-color="#9B0E1A"/>
+    </linearGradient>
+    <linearGradient id="ribbonGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFE066"/>
+      <stop offset="100%" stop-color="#D4A373"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#p9bg)"/>
+  <ellipse cx="200" cy="252" rx="112" ry="16" fill="#D8C7B4"/>
+  <!-- Festive pine sprigs behind box -->
+  <g fill="#1B4332">
+    <ellipse cx="104" cy="146" rx="28" ry="10" transform="rotate(-32 104 146)"/>
+    <ellipse cx="296" cy="146" rx="28" ry="10" transform="rotate(32 296 146)"/>
+  </g>
+  <!-- Gift box body -->
+  <rect x="114" y="116" width="172" height="130" rx="10" fill="url(#boxRed)"/>
+  <!-- Lid -->
+  <rect x="104" y="92" width="192" height="32" rx="7" fill="#C1121F"/>
+  <rect x="104" y="118" width="192" height="6" fill="#7D0A13" opacity="0.35"/>
+  <!-- Vertical & horizontal gold satin ribbons -->
+  <rect x="184" y="92" width="32" height="154" fill="url(#ribbonGold)"/>
+  <rect x="114" y="168" width="172" height="24" fill="url(#ribbonGold)"/>
+  <!-- Ribbon bow -->
+  <g transform="translate(200, 92)">
+    <path d="M0,0 C-18,-36 -56,-32 -48,-6 C-42,10 -14,6 0,0 Z" fill="#F4C430" stroke="#D4A373" stroke-width="1.5"/>
+    <path d="M0,0 C18,-36 56,-32 48,-6 C42,10 14,6 0,0 Z" fill="#F4C430" stroke="#D4A373" stroke-width="1.5"/>
+    <circle cx="0" cy="-2" r="10" fill="#E9B84A" stroke="#C5932A" stroke-width="1.5"/>
+  </g>
+  <!-- Gift tag -->
+  <g transform="translate(242, 134) rotate(14)">
+    <rect x="0" y="0" width="44" height="26" rx="4" fill="#FFFFFF" stroke="#D4A373" stroke-width="1.5"/>
+    <circle cx="8" cy="13" r="2.5" fill="#C1121F"/>
+    <line x1="15" y1="10" x2="36" y2="10" stroke="#1B4332" stroke-width="2" stroke-linecap="round"/>
+    <line x1="15" y1="16" x2="30" y2="16" stroke="#1B4332" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+  </g>
+</svg>

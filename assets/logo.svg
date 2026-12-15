@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 48" width="200" height="48" role="img" aria-label="XmasShop">
+  <defs>
+    <linearGradient id="logoBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1B4332"/>
+      <stop offset="100%" stop-color="#123023"/>
+    </linearGradient>
+    <linearGradient id="logoGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F4C430"/>
+      <stop offset="100%" stop-color="#D4A373"/>
+    </linearGradient>
+  </defs>
+  <!-- Pill container works cleanly on both light and dark headers -->
+  <rect x="1.5" y="1.5" width="197" height="45" rx="22.5" fill="url(#logoBg)" stroke="#E9B84A" stroke-width="1.5"/>
+  <!-- Tree emblem -->
+  <g transform="translate(14, 7)">
+    <circle cx="17" cy="17" r="16" fill="#235740" stroke="#E9B84A" stroke-width="1" stroke-opacity="0.5"/>
+    <!-- Star -->
+    <polygon points="17,4 18.6,8.2 23,8.5 19.6,11.2 20.7,15.4 17,13 13.3,15.4 14.4,11.2 11,8.5 15.4,8.2" fill="url(#logoGold)"/>
+    <!-- Tree layers -->
+    <polygon points="17,10 10.5,19 23.5,19" fill="#52B788"/>
+    <polygon points="17,15 8.5,25.5 25.5,25.5" fill="#40916C"/>
+    <!-- Ornaments -->
+    <circle cx="14.5" cy="17" r="1.4" fill="#C1121F"/>
+    <circle cx="19.5" cy="21.5" r="1.5" fill="#F4C430"/>
+    <circle cx="13" cy="23" r="1.3" fill="#FFFFFF"/>
+    <!-- Trunk -->
+    <rect x="15.3" y="25.5" width="3.4" height="4.2" rx="1" fill="#D4A373"/>
+  </g>
+  <!-- Wordmark -->
+  <text x="58" y="30" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Inter, sans-serif" font-size="21" font-weight="800" letter-spacing="-0.4">
+    <tspan fill="#FFFFFF">Xmas</tspan><tspan fill="#E9B84A">Shop</tspan>
+  </text>
+  <!-- Small festive dot accent -->
+  <circle cx="178" cy="15" r="2.8" fill="#C1121F"/>
+  <circle cx="185" cy="21" r="1.5" fill="#E9B84A"/>
+</svg>

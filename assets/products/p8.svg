@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Гирлянда-занавес Звёздный дождь 3х2 м">
+  <defs>
+    <linearGradient id="p8bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0E2433"/>
+      <stop offset="100%" stop-color="#1B3B4B"/>
+    </linearGradient>
+    <radialGradient id="sGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFE98A" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#F4C430" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#p8bg)"/>
+  <!-- Top curtain rod wire -->
+  <line x1="28" y1="32" x2="372" y2="32" stroke="#D4A373" stroke-width="2.5"/>
+  <!-- Vertical drops -->
+  <g stroke="#E9B84A" stroke-width="1.5" opacity="0.7">
+    <line x1="68" y1="32" x2="68" y2="196"/>
+    <line x1="122" y1="32" x2="122" y2="134"/>
+    <line x1="176" y1="32" x2="176" y2="232"/>
+    <line x1="230" y1="32" x2="230" y2="152"/>
+    <line x1="284" y1="32" x2="284" y2="214"/>
+    <line x1="336" y1="32" x2="336" y2="142"/>
+  </g>
+  <!-- Small LED beads along strings -->
+  <g fill="#FFF5C0">
+    <circle cx="68" cy="72" r="2.8"/><circle cx="68" cy="118" r="2.8"/><circle cx="68" cy="160" r="2.8"/>
+    <circle cx="122" cy="68" r="2.6"/><circle cx="122" cy="102" r="2.6"/>
+    <circle cx="176" cy="76" r="2.8"/><circle cx="176" cy="126" r="2.8"/><circle cx="176" cy="176" r="2.8"/>
+    <circle cx="230" cy="72" r="2.6"/><circle cx="230" cy="112" r="2.6"/>
+    <circle cx="284" cy="74" r="2.8"/><circle cx="284" cy="122" r="2.8"/><circle cx="284" cy="170" r="2.8"/>
+    <circle cx="336" cy="70" r="2.6"/><circle cx="336" cy="108" r="2.6"/>
+  </g>
+  <!-- Glowing Stars at bottom of drops -->
+  <g transform="translate(68, 206)">
+    <circle r="24" fill="url(#sGlow)"/>
+    <polygon points="0,-16 4.5,-5 16,-4 7,4 10,15 0,9 -10,15 -7,4 -16,-4 -4.5,-5" fill="#FFE066"/>
+  </g>
+  <g transform="translate(122, 142)">
+    <circle r="18" fill="url(#sGlow)"/>
+    <polygon points="0,-12 3.4,-3.8 12,-3 5.2,3 7.5,11 0,6.5 -7.5,11 -5.2,3 -12,-3 -3.4,-3.8" fill="#FFE066"/>
+  </g>
+  <g transform="translate(176, 244)">
+    <circle r="28" fill="url(#sGlow)"/>
+    <polygon points="0,-20 5.5,-6 20,-5 8.5,5 12,19 0,11 -12,19 -8.5,5 -20,-5 -5.5,-6" fill="#FFF0A6"/>
+  </g>
+  <g transform="translate(230, 162)">
+    <circle r="20" fill="url(#sGlow)"/>
+    <polygon points="0,-14 4,-4.2 14,-3.5 6,3.5 8.5,13 0,7.5 -8.5,13 -6,3.5 -14,-3.5 -4,-4.2" fill="#FFE066"/>
+  </g>
+  <g transform="translate(284, 224)">
+    <circle r="25" fill="url(#sGlow)"/>
+    <polygon points="0,-17 4.8,-5.2 17,-4.2 7.5,4.2 10.5,16 0,9.5 -10.5,16 -7.5,4.2 -17,-4.2 -4.8,-5.2" fill="#FFF0A6"/>
+  </g>
+  <g transform="translate(336, 152)">
+    <circle r="19" fill="url(#sGlow)"/>
+    <polygon points="0,-13 3.6,-4 13,-3.2 5.6,3.2 8,12 0,7 -8,12 -5.6,3.2 -13,-3.2 -3.6,-4" fill="#FFE066"/>
+  </g>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Рождественский венок Хвоя и корица 40 см">
+  <defs>
+    <linearGradient id="p11bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F6F8F7"/>
+      <stop offset="100%" stop-color="#E4ECE8"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#p11bg)"/>
+  <!-- Hanging ribbon -->
+  <line x1="200" y1="0" x2="200" y2="56" stroke="#C1121F" stroke-width="6"/>
+  <!-- Wreath base rings -->
+  <circle cx="200" cy="152" r="82" fill="none" stroke="#143628" stroke-width="44"/>
+  <circle cx="200" cy="152" r="82" fill="none" stroke="#1B4332" stroke-width="34" stroke-dasharray="14 8"/>
+  <circle cx="200" cy="152" r="82" fill="none" stroke="#2D6A4F" stroke-width="24" stroke-dasharray="10 12"/>
+  <circle cx="200" cy="152" r="80" fill="none" stroke="#40916C" stroke-width="10" stroke-dasharray="6 18"/>
+  <!-- Pinecones -->
+  <ellipse cx="128" cy="122" rx="10" ry="14" transform="rotate(-35 128 122)" fill="#7F4F24"/>
+  <ellipse cx="272" cy="122" rx="10" ry="14" transform="rotate(35 272 122)" fill="#7F4F24"/>
+  <ellipse cx="144" cy="214" rx="10" ry="14" transform="rotate(28 144 214)" fill="#7F4F24"/>
+  <ellipse cx="256" cy="214" rx="10" ry="14" transform="rotate(-28 256 214)" fill="#7F4F24"/>
+  <!-- Cinnamon sticks -->
+  <g transform="translate(274, 168) rotate(-25)">
+    <rect x="-14" y="-5" width="28" height="6" rx="3" fill="#B07D4F"/>
+    <rect x="-12" y="2" width="28" height="6" rx="3" fill="#9C6644"/>
+  </g>
+  <g transform="translate(122, 168) rotate(25)">
+    <rect x="-14" y="-5" width="28" height="6" rx="3" fill="#B07D4F"/>
+    <rect x="-12" y="2" width="28" height="6" rx="3" fill="#9C6644"/>
+  </g>
+  <!-- Red holly berries & gold baubles -->
+  <g fill="#C1121F">
+    <circle cx="152" cy="86" r="6"/><circle cx="162" cy="82" r="5.5"/><circle cx="156" cy="94" r="5"/>
+    <circle cx="246" cy="84" r="6"/><circle cx="254" cy="92" r="5.5"/>
+    <circle cx="200" cy="234" r="6.5"/><circle cx="190" cy="232" r="5.5"/><circle cx="210" cy="232" r="5.5"/>
+    <circle cx="118" cy="148" r="5.5"/><circle cx="282" cy="148" r="5.5"/>
+  </g>
+  <g fill="#E9B84A">
+    <circle cx="132" cy="192" r="7"/>
+    <circle cx="268" cy="192" r="7"/>
+    <circle cx="176" cy="76" r="6.5"/>
+    <circle cx="224" cy="76" r="6.5"/>
+  </g>
+  <!-- Velvet Crimson Bow at Top -->
+  <g transform="translate(200, 68)">
+    <!-- Ribbon tails -->
+    <polygon points="-8,4 -28,46 -12,42 0,10" fill="#A4101B"/>
+    <polygon points="8,4 28,46 12,42 0,10" fill="#A4101B"/>
+    <!-- Loops -->
+    <path d="M0,0 C-24,-28 -54,-18 -46,6 C-38,24 -12,12 0,0 Z" fill="#C1121F"/>
+    <path d="M0,0 C24,-28 54,-18 46,6 C38,24 12,12 0,0 Z" fill="#C1121F"/>
+    <circle cx="0" cy="2" r="9" fill="#9B0E1A"/>
+  </g>
+</svg>

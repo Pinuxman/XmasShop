@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Мини-ёлка настольная Хвойный уют 60 см">
+  <defs>
+    <linearGradient id="p3bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FBF7F0"/>
+      <stop offset="100%" stop-color="#EFE6D8"/>
+    </linearGradient>
+    <linearGradient id="burlap" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D4A373"/>
+      <stop offset="100%" stop-color="#B07D4F"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#p3bg)"/>
+  <!-- Table surface line -->
+  <rect x="0" y="248" width="400" height="52" fill="#E4D6C3"/>
+  <ellipse cx="200" cy="256" rx="64" ry="11" fill="#C9B79E"/>
+  <!-- Burlap pot -->
+  <path d="M158,200 L242,200 L234,252 Q200,262 166,252 Z" fill="url(#burlap)"/>
+  <!-- Burlap texture lines -->
+  <g stroke="#9C6B3F" stroke-width="1.2" opacity="0.35">
+    <line x1="164" y1="216" x2="236" y2="216"/>
+    <line x1="166" y1="230" x2="234" y2="230"/>
+    <line x1="168" y1="244" x2="232" y2="244"/>
+  </g>
+  <!-- Red ribbon around burlap -->
+  <rect x="159" y="206" width="82" height="10" rx="3" fill="#C1121F"/>
+  <ellipse cx="192" cy="211" rx="11" ry="6" transform="rotate(-15 192 211)" fill="#D91E2A"/>
+  <ellipse cx="208" cy="211" rx="11" ry="6" transform="rotate(15 208 211)" fill="#D91E2A"/>
+  <circle cx="200" cy="211" r="4.5" fill="#9B0E1A"/>
+  <!-- Compact lush mini pine -->
+  <polygon points="200,118 134,202 266,202" fill="#1B4332"/>
+  <polygon points="200,82 146,162 254,162" fill="#2D6A4F"/>
+  <polygon points="200,48 162,120 238,120" fill="#40916C"/>
+  <!-- Natural pinecones & red berries -->
+  <ellipse cx="174" cy="146" rx="7" ry="10" transform="rotate(-20 174 146)" fill="#8B5A2B"/>
+  <ellipse cx="226" cy="176" rx="7.5" ry="10.5" transform="rotate(18 226 176)" fill="#8B5A2B"/>
+  <ellipse cx="198" cy="112" rx="6" ry="8.5" fill="#8B5A2B"/>
+  <circle cx="182" cy="178" r="4.5" fill="#C1121F"/>
+  <circle cx="190" cy="182" r="4" fill="#C1121F"/>
+  <circle cx="216" cy="136" r="4.5" fill="#C1121F"/>
+  <circle cx="224" cy="140" r="3.8" fill="#C1121F"/>
+  <!-- Tiny snow dots on branches -->
+  <circle cx="200" cy="48" r="4" fill="#FFFFFF" opacity="0.85"/>
+  <circle cx="164" cy="120" r="3" fill="#FFFFFF" opacity="0.8"/>
+  <circle cx="236" cy="120" r="3" fill="#FFFFFF" opacity="0.8"/>
+</svg>

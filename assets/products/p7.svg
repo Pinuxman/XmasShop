@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Гирлянда-роса Тёплый свет 20 м">
+  <defs>
+    <linearGradient id="p7bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#112A20"/>
+      <stop offset="100%" stop-color="#1E4A37"/>
+    </linearGradient>
+    <radialGradient id="ledGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF9D6" stop-opacity="1"/>
+      <stop offset="35%" stop-color="#F4C430" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#F4C430" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#p7bg)"/>
+  <!-- Soft bokeh lights in background -->
+  <circle cx="80" cy="64" r="24" fill="#F4C430" opacity="0.1"/>
+  <circle cx="326" cy="84" r="30" fill="#F4C430" opacity="0.09"/>
+  <circle cx="312" cy="236" r="22" fill="#E9B84A" opacity="0.1"/>
+  <!-- Copper wire graceful curves -->
+  <path d="M24,96 Q116,184 204,114 T378,128" fill="none" stroke="#D4A373" stroke-width="2" opacity="0.85"/>
+  <path d="M20,174 Q122,94 218,194 T380,178" fill="none" stroke="#D4A373" stroke-width="2" opacity="0.8"/>
+  <path d="M72,246 Q178,176 266,226 T364,234" fill="none" stroke="#D4A373" stroke-width="1.8" opacity="0.7"/>
+  <!-- Warm glowing micro-LEDs -->
+  <g>
+    <circle cx="64" cy="128" r="16" fill="url(#ledGlow)"/><circle cx="64" cy="128" r="3.5" fill="#FFFDF0"/>
+    <circle cx="116" cy="146" r="20" fill="url(#ledGlow)"/><circle cx="116" cy="146" r="4" fill="#FFFDF0"/>
+    <circle cx="164" cy="134" r="18" fill="url(#ledGlow)"/><circle cx="164" cy="134" r="3.8" fill="#FFFDF0"/>
+    <circle cx="212" cy="112" r="22" fill="url(#ledGlow)"/><circle cx="212" cy="112" r="4.2" fill="#FFFDF0"/>
+    <circle cx="272" cy="108" r="17" fill="url(#ledGlow)"/><circle cx="272" cy="108" r="3.5" fill="#FFFDF0"/>
+    <circle cx="332" cy="124" r="20" fill="url(#ledGlow)"/><circle cx="332" cy="124" r="4" fill="#FFFDF0"/>
+
+    <circle cx="92" cy="138" r="15" fill="url(#ledGlow)"/><circle cx="92" cy="138" r="3" fill="#FFFDF0"/>
+    <circle cx="144" cy="154" r="19" fill="url(#ledGlow)"/><circle cx="144" cy="154" r="3.8" fill="#FFFDF0"/>
+    <circle cx="198" cy="176" r="22" fill="url(#ledGlow)"/><circle cx="198" cy="176" r="4.2" fill="#FFFDF0"/>
+    <circle cx="256" cy="196" r="18" fill="url(#ledGlow)"/><circle cx="256" cy="196" r="3.8" fill="#FFFDF0"/>
+    <circle cx="314" cy="186" r="16" fill="url(#ledGlow)"/><circle cx="314" cy="186" r="3.5" fill="#FFFDF0"/>
+
+    <circle cx="122" cy="218" r="17" fill="url(#ledGlow)"/><circle cx="122" cy="218" r="3.5" fill="#FFFDF0"/>
+    <circle cx="182" cy="204" r="16" fill="url(#ledGlow)"/><circle cx="182" cy="204" r="3.2" fill="#FFFDF0"/>
+    <circle cx="242" cy="218" r="19" fill="url(#ledGlow)"/><circle cx="242" cy="218" r="3.8" fill="#FFFDF0"/>
+    <circle cx="302" cy="230" r="16" fill="url(#ledGlow)"/><circle cx="302" cy="230" r="3.2" fill="#FFFDF0"/>
+  </g>
+</svg>

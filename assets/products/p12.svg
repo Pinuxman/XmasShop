@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Подсвечник-фонарь Скандинавская зима">
+  <defs>
+    <linearGradient id="p12bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E2B26"/>
+      <stop offset="100%" stop-color="#2D4239"/>
+    </linearGradient>
+    <radialGradient id="candleGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF2B2" stop-opacity="0.85"/>
+      <stop offset="45%" stop-color="#F4C430" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#F4C430" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#p12bg)"/>
+  <!-- Warm ambient light -->
+  <circle cx="200" cy="166" r="110" fill="url(#candleGlow)"/>
+  <!-- Surface -->
+  <rect x="0" y="254" width="400" height="46" fill="#16211D"/>
+  <!-- Hanging ring -->
+  <circle cx="200" cy="40" r="14" fill="none" stroke="#E9B84A" stroke-width="4"/>
+  <!-- Lantern dome & chimney -->
+  <rect x="184" y="54" width="32" height="14" rx="4" fill="#1A1F1C"/>
+  <path d="M150,96 L184,66 L216,66 L250,96 Z" fill="#1A1F1C"/>
+  <rect x="142" y="94" width="116" height="10" rx="3" fill="#2B332F"/>
+  <!-- Glass body -->
+  <rect x="150" y="104" width="100" height="136" fill="#FFF8E1" fill-opacity="0.14" stroke="#1A1F1C" stroke-width="6"/>
+  <!-- Pillar candle inside -->
+  <rect x="180" y="170" width="40" height="66" rx="4" fill="#FAF3E0"/>
+  <ellipse cx="200" cy="170" rx="20" ry="4.5" fill="#EDE0C2"/>
+  <!-- Candle wick & flame -->
+  <line x1="200" y1="162" x2="200" y2="170" stroke="#3D312A" stroke-width="2"/>
+  <path d="M200,136 C210,150 208,164 200,164 C192,164 190,150 200,136 Z" fill="#F4C430"/>
+  <path d="M200,146 C205,153 204,162 200,162 C196,162 195,153 200,146 Z" fill="#FFFDF0"/>
+  <!-- Glass cross mullions -->
+  <line x1="150" y1="104" x2="250" y2="240" stroke="#1A1F1C" stroke-width="2.5" opacity="0.45"/>
+  <line x1="250" y1="104" x2="150" y2="240" stroke="#1A1F1C" stroke-width="2.5" opacity="0.45"/>
+  <!-- Base -->
+  <rect x="140" y="238" width="120" height="16" rx="4" fill="#1A1F1C"/>
+  <rect x="154" y="252" width="14" height="6" rx="2" fill="#E9B84A"/>
+  <rect x="232" y="252" width="14" height="6" rx="2" fill="#E9B84A"/>
+  <!-- Decorative pine sprig beside lantern -->
+  <ellipse cx="272" cy="248" rx="20" ry="7" transform="rotate(-12 272 248)" fill="#2D6A4F"/>
+  <circle cx="264" cy="246" r="4" fill="#C1121F"/>
+  <circle cx="272" cy="250" r="3.5" fill="#C1121F"/>
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Снежный шар Волшебный домик музыкальный">
+  <defs>
+    <linearGradient id="p10bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EAF2F6"/>
+      <stop offset="100%" stop-color="#D6E4EC"/>
+    </linearGradient>
+    <radialGradient id="globeSky" cx="45%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#356888"/>
+      <stop offset="100%" stop-color="#142C3D"/>
+    </radialGradient>
+    <linearGradient id="woodBase" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6F1D1B"/>
+      <stop offset="50%" stop-color="#9E2A2B"/>
+      <stop offset="100%" stop-color="#5A1514"/>
+    </linearGradient>
+    <clipPath id="globeClip">
+      <circle cx="200" cy="132" r="88"/>
+    </clipPath>
+  </defs>
+  <rect width="400" height="300" fill="url(#p10bg)"/>
+  <ellipse cx="200" cy="264" rx="82" ry="12" fill="#B2C5D0"/>
+  <!-- Glass globe interior -->
+  <g clip-path="url(#globeClip)">
+    <circle cx="200" cy="132" r="88" fill="url(#globeSky)"/>
+    <!-- Snowy ground inside -->
+    <ellipse cx="200" cy="204" rx="92" ry="32" fill="#F8FAF9"/>
+    <!-- Pine tree inside -->
+    <polygon points="156,126 136,162 176,162" fill="#2D6A4F"/>
+    <polygon points="156,144 132,186 180,186" fill="#1B4332"/>
+    <!-- Cozy cabin -->
+    <rect x="190" y="146" width="54" height="40" rx="2" fill="#D4A373"/>
+    <polygon points="182,148 217,118 252,148" fill="#C1121F"/>
+    <!-- Snow on roof -->
+    <path d="M182,148 L217,118 L252,148 L244,148 L217,125 L190,148 Z" fill="#FFFFFF"/>
+    <!-- Glowing warm window -->
+    <rect x="202" y="156" width="16" height="16" rx="2" fill="#FFE066"/>
+    <line x1="210" y1="156" x2="210" y2="172" stroke="#9C6644" stroke-width="1.5"/>
+    <line x1="202" y1="164" x2="218" y2="164" stroke="#9C6644" stroke-width="1.5"/>
+    <rect x="224" y="160" width="12" height="26" rx="1" fill="#7F4F24"/>
+    <!-- Snowflakes swirling inside -->
+    <g fill="#FFFFFF" opacity="0.9">
+      <circle cx="152" cy="84" r="3"/>
+      <circle cx="192" cy="70" r="2.5"/>
+      <circle cx="238" cy="88" r="3.2"/>
+      <circle cx="174" cy="108" r="2.2"/>
+      <circle cx="256" cy="124" r="2.8"/>
+      <circle cx="138" cy="134" r="2.5"/>
+      <circle cx="218" cy="98" r="2.2"/>
+    </g>
+  </g>
+  <!-- Glass sphere rim & specular highlight -->
+  <circle cx="200" cy="132" r="88" fill="none" stroke="#FFFFFF" stroke-width="3" opacity="0.75"/>
+  <path d="M142,92 A72,72 0 0,1 186,58" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.55"/>
+  <!-- Wooden & gold musical base -->
+  <path d="M140,206 L260,206 L272,254 Q200,266 128,254 Z" fill="url(#woodBase)"/>
+  <rect x="136" y="200" width="128" height="10" rx="5" fill="#E9B84A"/>
+  <!-- Gold nameplate -->
+  <rect x="172" y="224" width="56" height="18" rx="4" fill="#F4C430"/>
+  <line x1="184" y1="233" x2="216" y2="233" stroke="#6F1D1B" stroke-width="2" stroke-linecap="round"/>
+</svg>

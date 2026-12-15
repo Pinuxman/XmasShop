@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Верхушка на ёлку Вифлеемская звезда">
+  <defs>
+    <linearGradient id="p5bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#163528"/>
+      <stop offset="100%" stop-color="#1B4332"/>
+    </linearGradient>
+    <radialGradient id="starGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFE680" stop-opacity="0.55"/>
+      <stop offset="60%" stop-color="#E9B84A" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#E9B84A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="starMetal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF2B2"/>
+      <stop offset="50%" stop-color="#F4C430"/>
+      <stop offset="100%" stop-color="#B8860B"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#p5bg)"/>
+  <!-- Warm halo -->
+  <circle cx="200" cy="134" r="115" fill="url(#starGlow)"/>
+  <!-- Spiral topper mount -->
+  <path d="M188,212 C188,222 212,222 212,230 C212,238 186,238 186,246 C186,254 214,254 214,262 C214,268 190,268 190,274" fill="none" stroke="url(#starMetal)" stroke-width="5" stroke-linecap="round"/>
+  <!-- 8-point Bethlehem Star -->
+  <g transform="translate(200, 134)">
+    <!-- Secondary diagonal rays -->
+    <polygon points="0,-60 12,-12 60,0 12,12 0,60 -12,12 -60,0 -12,-12" transform="rotate(45)" fill="#D4A373" opacity="0.85"/>
+    <!-- Primary cross rays -->
+    <polygon points="0,-96 18,-18 96,0 18,18 0,96 -18,18 -96,0 -18,-18" fill="url(#starMetal)"/>
+    <!-- Filigree inner star -->
+    <polygon points="0,-64 11,-11 64,0 11,11 0,64 -11,11 -64,0 -11,-11" fill="none" stroke="#FFF9DB" stroke-width="2.2"/>
+    <circle cx="0" cy="0" r="14" fill="#FFF2B2"/>
+    <circle cx="0" cy="0" r="7" fill="#E9B84A"/>
+  </g>
+  <!-- Twinkling dots -->
+  <g fill="#FFF3B0" opacity="0.85">
+    <circle cx="88" cy="68" r="3"/>
+    <circle cx="314" cy="76" r="2.8"/>
+    <circle cx="102" cy="212" r="2.5"/>
+    <circle cx="302" cy="204" r="3"/>
+  </g>
+</svg>
