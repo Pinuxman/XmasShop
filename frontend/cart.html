@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Корзина — XmasShop</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <!-- Шапка сайта -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="brand-link" aria-label="XmasShop — на главную">
+        <img src="/assets/logo.svg" alt="XmasShop" class="brand-logo">
+      </a>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="/" class="nav-link">Каталог</a>
+        <a href="/cart.html" class="nav-link active">
+          Корзина
+          <span id="cart-badge" class="cart-badge">0</span>
+        </a>
+        <a href="/order.html" class="nav-link">Проверить заказ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <section class="page-section">
+      <div class="container">
+        <h1 class="page-title">Корзина и оформление заказа</h1>
+
+        <!-- Пустая корзина -->
+        <div id="cart-empty" class="state-card" hidden>
+          <div class="state-icon" aria-hidden="true">&#127873;</div>
+          <h2 class="state-title">Ваша корзина пока пуста</h2>
+          <p class="state-text">Добавьте новогодние товары из каталога, чтобы оформить заказ.</p>
+          <a href="/" class="btn btn-primary btn-lg">Перейти в каталог</a>
+        </div>
+
+        <!-- Подтверждение успешно оформленного заказа -->
+        <div id="order-confirmation" class="card confirmation-card" hidden>
+          <div class="confirmation-icon" aria-hidden="true">&#10003;</div>
+          <h2 class="state-title">Заказ успешно оформлен!</h2>
+          <p class="state-text">Спасибо за покупку в XmasShop. Номер вашего заказа:</p>
+          <div id="confirmed-order-id" class="confirmation-order-id"></div>
+          <p id="confirmed-order-total" class="state-text"></p>
+          <div class="confirmation-actions">
+            <a id="confirmed-order-link" href="/order.html" class="btn btn-primary btn-lg">
+              Посмотреть статус заказа
+            </a>
+            <a href="/" class="btn btn-outline btn-lg">Вернуться в каталог</a>
+          </div>
+        </div>
+
+        <!-- Основное содержимое корзины -->
+        <div id="cart-content" class="cart-layout" hidden>
+          <!-- Список товаров -->
+          <div class="card">
+            <div class="card-header">
+              <h2 class="card-title">Товары в корзине</h2>
+              <button type="button" id="clear-cart-btn" class="btn btn-ghost">Очистить</button>
+            </div>
+            <div id="cart-items-list" class="cart-items-list"></div>
+          </div>
+
+          <!-- Боковая колонка: промокод, итоги и форма оформления -->
+          <div class="cart-sidebar">
+            <!-- Блок итогов и промокода -->
+            <div class="card">
+              <h2 class="card-title" style="margin-bottom: 14px;">Итого по заказу</h2>
+
+              <form id="promo-form" class="promo-form">
+                <input
+                  type="text"
+                  id="promo-input"
+                  class="form-input"
+                  placeholder="Введите промокод"
+                  aria-label="Промокод"
+                >
+                <button type="submit" id="apply-promo-btn" class="btn btn-outline">Применить</button>
+              </form>
+              <p class="promo-hint">Попробуйте промокоды: <strong>NEWYEAR2026</strong>, <strong>SANTA15</strong>, <strong>WINTER5</strong></p>
+              <div id="promo-message" class="promo-msg" hidden></div>
+
+              <div class="summary-list">
+                <div class="summary-row">
+                  <span>Подытог</span>
+                  <span id="summary-subtotal">0 ₽</span>
+                </div>
+                <div id="summary-discount-row" class="summary-row summary-row--discount" hidden>
+                  <span id="summary-discount-label">Скидка</span>
+                  <span id="summary-discount">-0 ₽</span>
+                </div>
+                <div class="summary-row summary-row--total">
+                  <span>Итого</span>
+                  <span id="summary-total">0 ₽</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Форма оформления заказа -->
+            <div class="card">
+              <h2 class="card-title" style="margin-bottom: 16px;">Данные для доставки</h2>
+
+              <div id="checkout-error" class="alert alert-error" hidden></div>
+
+              <form id="checkout-form" novalidate>
+                <div class="form-group">
+                  <label for="customer-name" class="form-label">
+                    Имя <span class="required-star">*</span>
+                  </label>
+                  <input
+                    type="text"
+                    id="customer-name"
+                    name="customer_name"
+                    class="form-input"
+                    placeholder="Например, Иван Петров"
+                    required
+                  >
+                </div>
+
+                <div class="form-group">
+                  <label for="customer-phone" class="form-label">
+                    Телефон <span class="required-star">*</span>
+                  </label>
+                  <input
+                    type="tel"
+                    id="customer-phone"
+                    name="phone"
+                    class="form-input"
+                    placeholder="+7 (999) 123-45-67"
+                    required
+                  >
+                </div>
+
+                <div class="form-group">
+                  <label for="customer-email" class="form-label">Email</label>
+                  <input
+                    type="email"
+                    id="customer-email"
+                    name="email"
+                    class="form-input"
+                    placeholder="ivan@example.com"
+                  >
+                </div>
+
+                <div class="form-group">
+                  <label for="customer-address" class="form-label">
+                    Адрес доставки <span class="required-star">*</span>
+                  </label>
+                  <input
+                    type="text"
+                    id="customer-address"
+                    name="address"
+                    class="form-input"
+                    placeholder="г. Москва, ул. Снежная, д. 12, кв. 45"
+                    required
+                  >
+                </div>
+
+                <div class="form-group">
+                  <label for="customer-comment" class="form-label">Комментарий к заказу</label>
+                  <textarea
+                    id="customer-comment"
+                    name="comment"
+                    class="form-textarea"
+                    placeholder="Пожелания по времени доставки или упаковке"
+                  ></textarea>
+                </div>
+
+                <button type="submit" id="checkout-submit-btn" class="btn btn-accent btn-lg btn-block">
+                  Оформить заказ
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Подвал сайта -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>&copy; 2026 XmasShop — Новогодний интернет-магазин</div>
+      <div class="footer-links">
+        <a href="/">Каталог</a>
+        <a href="/cart.html">Корзина</a>
+        <a href="/order.html">Проверить заказ</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Подключаем скрипты по порядку -->
+  <script src="/js/api.js"></script>
+  <script src="/js/cart-storage.js"></script>
+  <script src="/js/cart.js"></script>
+</body>
+</html>

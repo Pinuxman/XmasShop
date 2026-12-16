@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Проверка заказа — XmasShop</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <!-- Шапка сайта -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="brand-link" aria-label="XmasShop — на главную">
+        <img src="/assets/logo.svg" alt="XmasShop" class="brand-logo">
+      </a>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="/" class="nav-link">Каталог</a>
+        <a href="/cart.html" class="nav-link">
+          Корзина
+          <span id="cart-badge" class="cart-badge">0</span>
+        </a>
+        <a href="/order.html" class="nav-link active">Проверить заказ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <section class="page-section">
+      <div class="container">
+        <h1 class="page-title" style="text-align: center;">Проверка статуса заказа</h1>
+
+        <!-- Форма поиска заказа -->
+        <div class="card order-lookup-card">
+          <form id="order-lookup-form" class="lookup-form">
+            <input
+              type="text"
+              id="order-id-input"
+              class="form-input"
+              placeholder="Введите номер заказа, например XMAS-1001"
+              aria-label="Номер заказа"
+              required
+            >
+            <button type="submit" id="order-lookup-btn" class="btn btn-primary">
+              Проверить
+            </button>
+          </form>
+          <p class="lookup-hint">
+            Для примера проверьте демо-заказ:
+            <button type="button" id="demo-order-btn" class="demo-id-btn">XMAS-1001</button>
+          </p>
+          <div id="order-error" class="alert alert-error" style="margin-top: 16px; margin-bottom: 0;" hidden></div>
+        </div>
+
+        <!-- Карточка найденного заказа -->
+        <div id="order-result" class="card order-details-card" hidden>
+          <div class="order-header">
+            <div>
+              <h2 id="result-order-id" class="order-number"></h2>
+              <p id="result-order-date" class="order-date"></p>
+            </div>
+            <span id="result-order-status" class="status-badge"></span>
+          </div>
+
+          <div class="order-info-grid">
+            <div>
+              <div class="info-item-label">Получатель</div>
+              <div id="result-customer-name" class="info-item-value"></div>
+            </div>
+            <div>
+              <div class="info-item-label">Телефон</div>
+              <div id="result-customer-phone" class="info-item-value"></div>
+            </div>
+            <div id="result-email-wrap">
+              <div class="info-item-label">Email</div>
+              <div id="result-customer-email" class="info-item-value"></div>
+            </div>
+            <div>
+              <div class="info-item-label">Адрес доставки</div>
+              <div id="result-customer-address" class="info-item-value"></div>
+            </div>
+            <div id="result-comment-wrap" style="grid-column: 1 / -1;">
+              <div class="info-item-label">Комментарий</div>
+              <div id="result-customer-comment" class="info-item-value"></div>
+            </div>
+          </div>
+
+          <h3 class="card-title" style="font-size: 17px; margin-bottom: 10px;">Состав заказа</h3>
+          <table class="order-items-table">
+            <thead>
+              <tr>
+                <th>Товар</th>
+                <th>Кол-во</th>
+                <th>Сумма</th>
+              </tr>
+            </thead>
+            <tbody id="result-items-body"></tbody>
+          </table>
+
+          <div class="summary-list" style="margin-top: 12px;">
+            <div class="summary-row">
+              <span>Подытог</span>
+              <span id="result-subtotal"></span>
+            </div>
+            <div id="result-discount-row" class="summary-row summary-row--discount" hidden>
+              <span id="result-discount-label">Скидка</span>
+              <span id="result-discount"></span>
+            </div>
+            <div class="summary-row summary-row--total">
+              <span>Итого</span>
+              <span id="result-total"></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Информационный блок "О магазине и доставке" -->
+        <section class="about-section" aria-labelledby="about-heading">
+          <h2 id="about-heading" class="section-title" style="text-align: center;">
+            О магазине и доставке
+          </h2>
+          <div class="about-grid">
+            <div class="about-card">
+              <div class="about-card-icon" aria-hidden="true">&#128666;</div>
+              <h3>Быстрая доставка</h3>
+              <p>
+                Доставляем курьером по Москве и Санкт-Петербургу за 1–2 дня, а также отправляем
+                заказы по всей России бережно упакованными в праздничные коробки.
+              </p>
+            </div>
+            <div class="about-card">
+              <div class="about-card-icon" aria-hidden="true">&#127876;</div>
+              <h3>Проверенное качество</h3>
+              <p>
+                Все искусственные ёлки гипоаллергенны и долговечны, а гирлянды проходят проверку
+                перед отправкой со склада, чтобы праздник прошёл без забот.
+              </p>
+            </div>
+            <div class="about-card">
+              <div class="about-card-icon" aria-hidden="true">&#128222;</div>
+              <h3>Поддержка каждый день</h3>
+              <p>
+                По вопросам заказа пишите на <strong>hello@xmasshop.ru</strong> или звоните по
+                телефону <strong>+7 (800) 555-20-26</strong> ежедневно с 09:00 до 21:00.
+              </p>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <!-- Подвал сайта -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>&copy; 2026 XmasShop — Новогодний интернет-магазин</div>
+      <div class="footer-links">
+        <a href="/">Каталог</a>
+        <a href="/cart.html">Корзина</a>
+        <a href="/order.html">Проверить заказ</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Подключаем скрипты по порядку -->
+  <script src="/js/api.js"></script>
+  <script src="/js/cart-storage.js"></script>
+  <script src="/js/order.js"></script>
+</body>
+</html>
