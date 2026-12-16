@@ -1,0 +1,25 @@
+[
+  {
+    "id": "XMAS-1001",
+    "customer_name": "Анна Смирнова",
+    "phone": "+7 (999) 111-22-33",
+    "email": "anna@example.com",
+    "address": "г. Москва, ул. Снежная, д. 12, кв. 45",
+    "comment": "Позвонить за 30 минут",
+    "promo_code": "NEWYEAR2026",
+    "items": [
+      {
+        "product_id": 1,
+        "name": "Ель искусственная «Скандинавия» 180 см",
+        "price": 8990,
+        "quantity": 1
+      }
+    ],
+    "subtotal": 8990,
+    "discount_percent": 10,
+    "discount_amount": 899,
+    "total": 8091,
+    "status": "Собирается на складе",
+    "created_at": "2026-12-14 12:00"
+  }
+]

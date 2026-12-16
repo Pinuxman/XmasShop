@@ -1,0 +1,17 @@
+[
+  {
+    "code": "NEWYEAR2026",
+    "discount_percent": 10,
+    "description": "Новогодняя скидка 10%"
+  },
+  {
+    "code": "SANTA15",
+    "discount_percent": 15,
+    "description": "Скидка от Деда Мороза 15%"
+  },
+  {
+    "code": "WINTER5",
+    "discount_percent": 5,
+    "description": "Зимняя скидка 5%"
+  }
+]
