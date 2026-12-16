@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>XmasShop — Новогодний интернет-магазин</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <!-- Шапка сайта -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="brand-link" aria-label="XmasShop — на главную">
+        <img src="/assets/logo.svg" alt="XmasShop" class="brand-logo">
+      </a>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="/" class="nav-link active">Каталог</a>
+        <a href="/cart.html" class="nav-link">
+          Корзина
+          <span id="cart-badge" class="cart-badge">0</span>
+        </a>
+        <a href="/order.html" class="nav-link">Проверить заказ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <!-- Праздничный Hero-баннер -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-card">
+          <div class="hero-text">
+            <div class="hero-badge">
+              <span>Скидка 10% по промокоду</span>
+              <code>NEWYEAR2026</code>
+            </div>
+            <h1 class="hero-title">Новогоднее настроение с доставкой домой</h1>
+            <p class="hero-subtitle">
+              Пушистые ёлки, стеклянные игрушки, тёплые гирлянды и праздничные подарки —
+              всё для уютного Нового года в одном каталоге.
+            </p>
+            <div class="hero-actions">
+              <a href="#catalog" class="btn btn-accent btn-lg">Перейти в каталог</a>
+              <a href="/order.html" class="hero-link-secondary">Проверить статус заказа</a>
+            </div>
+          </div>
+          <div class="hero-media">
+            <img
+              src="/assets/hero-banner.svg"
+              alt="Новогодняя ёлка и подарки"
+              class="hero-illustration"
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Каталог товаров -->
+    <section id="catalog" class="catalog-section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Каталог товаров</h2>
+          <p id="catalog-count" class="catalog-count"></p>
+        </div>
+
+        <!-- Панель фильтров, поиска и сортировки -->
+        <div class="filter-bar">
+          <div id="category-pills" class="category-pills" role="group" aria-label="Категории товаров">
+            <button type="button" class="pill-btn active" data-category="">Все</button>
+            <button type="button" class="pill-btn" data-category="trees">Ёлки</button>
+            <button type="button" class="pill-btn" data-category="ornaments">Ёлочные игрушки</button>
+            <button type="button" class="pill-btn" data-category="lights">Гирлянды</button>
+            <button type="button" class="pill-btn" data-category="gifts">Подарки</button>
+            <button type="button" class="pill-btn" data-category="decor">Декор</button>
+          </div>
+
+          <div class="search-sort-row">
+            <div class="search-box">
+              <span class="search-icon" aria-hidden="true">&#128269;</span>
+              <input
+                type="search"
+                id="search-input"
+                class="form-input search-input"
+                placeholder="Поиск по названию или описанию..."
+                aria-label="Поиск товаров"
+              >
+            </div>
+
+            <div class="sort-box">
+              <label for="sort-select" class="sort-label">Сортировка:</label>
+              <select id="sort-select" class="form-select">
+                <option value="">По умолчанию</option>
+                <option value="price_asc">Сначала дешевле</option>
+                <option value="price_desc">Сначала дороже</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <!-- Сообщение об ошибке загрузки -->
+        <div id="catalog-error" class="alert alert-error" hidden></div>
+
+        <!-- Сетка товаров -->
+        <div id="products-grid" class="products-grid"></div>
+
+        <!-- Пустое состояние (если ничего не найдено) -->
+        <div id="catalog-empty" class="state-card" hidden>
+          <div class="state-icon" aria-hidden="true">&#10052;</div>
+          <h3 class="state-title">Товары не найдены</h3>
+          <p class="state-text">Попробуйте изменить категорию или поисковый запрос.</p>
+          <button type="button" id="reset-filters-btn" class="btn btn-outline">
+            Сбросить фильтры
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Модальное окно карточки товара -->
+  <div id="product-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-dialog">
+      <button type="button" id="modal-close" class="modal-close" aria-label="Закрыть окно">&times;</button>
+      <div class="modal-content">
+        <div class="modal-media">
+          <span id="modal-badge" class="product-badge" hidden></span>
+          <img id="modal-image" src="" alt="">
+        </div>
+        <div class="modal-info">
+          <span id="modal-category" class="product-category"></span>
+          <h2 id="modal-title" class="modal-title"></h2>
+          <div id="modal-stock" class="modal-stock"></div>
+          <p id="modal-description" class="modal-description"></p>
+          <div class="modal-footer">
+            <div class="price-row">
+              <span id="modal-price" class="price-current"></span>
+              <span id="modal-old-price" class="price-old" hidden></span>
+            </div>
+            <button type="button" id="modal-add-btn" class="btn btn-primary btn-lg btn-block">
+              В корзину
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Подвал сайта -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>&copy; 2026 XmasShop — Новогодний интернет-магазин</div>
+      <div class="footer-links">
+        <a href="/">Каталог</a>
+        <a href="/cart.html">Корзина</a>
+        <a href="/order.html">Проверить заказ</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Подключаем скрипты по порядку -->
+  <script src="/js/api.js"></script>
+  <script src="/js/cart-storage.js"></script>
+  <script src="/js/catalog.js"></script>
+</body>
+</html>
